@@ -62,7 +62,7 @@
   <header class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-slate-200">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
       <div class="flex items-center gap-3">
-        <!-- Boxed H&M Emblem matching business card -->
+        <!-- Boxed H&M Emblem -->
         <div class="w-10 h-10 bg-brand-700 border-2 border-brand-800 rounded flex items-center justify-center shadow-sm">
           <span class="text-white font-extrabold text-xs tracking-tight border border-white/90 px-1 py-0.5 leading-none">H&amp;M</span>
         </div>
@@ -108,15 +108,15 @@
       <div class="mt-8 grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 pt-6 border-t border-white/10 text-xs sm:text-sm">
         <div class="flex items-center gap-2.5 text-brand-100">
           <svg class="w-5 h-5 text-brand-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-          <span>Up to 175,000 Miles Eligibility</span>
+          <span>Up to 175,000 Miles &amp; Salvage Eligible</span>
         </div>
         <div class="flex items-center gap-2.5 text-brand-100">
           <svg class="w-5 h-5 text-brand-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-          <span>$0 to $500 &amp; Waived Deductibles</span>
+          <span>$0 to $500 Deductible Options</span>
         </div>
         <div class="flex items-center gap-2.5 text-brand-100">
           <svg class="w-5 h-5 text-brand-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
-          <span>Dedicated EV, CPO &amp; Wrap Plans</span>
+          <span>EV ($40k Battery), CPO, Wrap &amp; GAP</span>
         </div>
         <div class="flex items-center gap-2.5 text-brand-100">
           <svg class="w-5 h-5 text-brand-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
@@ -173,7 +173,7 @@
       </div>
     </div>
 
-    <!-- Empty State (if filters match nothing) -->
+    <!-- Empty State -->
     <div id="emptyState" class="hidden bg-white rounded-xl border border-slate-200 p-12 text-center">
       <p class="text-slate-700 font-semibold">No programs match the selected filter combination.</p>
       <button onclick="resetFilters()" class="mt-3 text-xs font-semibold text-brand-700 hover:underline">Reset All Filters</button>
@@ -182,7 +182,7 @@
     <!-- MATRIX TABLE VIEW -->
     <div id="matrixContainer" class="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden">
       <div class="table-scroll overflow-x-auto">
-        <table class="w-full text-left border-collapse min-w-[1060px]" id="comparisonTable">
+        <table class="w-full text-left border-collapse min-w-[1080px]" id="comparisonTable">
           <thead id="tableHead"></thead>
           <tbody id="tableBody" class="divide-y divide-slate-200 text-sm"></tbody>
         </table>
@@ -337,7 +337,6 @@
   <script>
     // =========================================================================
     // H&M FLEET — 5 WARRANTY & LOYALTY PROGRAMS DATA
-    // To add a 6th or 7th program later, duplicate any object block below.
     // =========================================================================
     const PROVIDERS = [
       {
@@ -348,19 +347,20 @@
         badge: "Core Full-Line VSC",
         segment: "full-line",
         liftCommercialEligible: true,
-        bestFor: "Franchise & Independent Retail Lots (New & Used)",
+        bestFor: "Franchise & Independent Retail Lots (New, Used & Salvage)",
         coverageTiers: "Ignition (Powertrain), Accelerate (Mid), Overdrive (High), Redline (Exclusionary)",
-        maxEligibility: "No Model Year Limit • Up to 175,000 Miles at Sale",
+        maxEligibility: "No Model Year Limit • Up to 175,000 Mi • Salvage Eligible ($0 Surcharge)",
         maxTerms: "Up to 120 Mos / 125k Mi (Add-On up to 84 Mos / 125k Mi)",
-        deductibles: ["$0", "$50", "$100", "$150", "$250", "$500", "Up to $100 Waived at Selling Dealer"],
+        deductibles: ["$0", "$100", "$150", "$250", "$500", "Up to $100 Waived at Selling Dealer"],
+        salvageGapRules: "Salvage Title Vehicles Eligible with $0 Surcharge",
         limitOfLiability: "Actual Cash Value (ACV) per NADA Guide",
         rentalTowing: "Rental $40/day (5 days max, immediate if left at shop) • Towing $100/occurrence • 24/7 Roadside",
-        surchargesOptions: "4WD/AWD, Diesel, 1-Ton, Turbo/Supercharger, Lift Kits up to 6\", Commercial, Rideshare, Hybrid, Maintenance Pkgs 1–3",
+        surchargesOptions: "Salvage Cars ($0 Surcharge), 4WD/AWD, Diesel, 1-Ton, Turbo/Supercharger, Lift Kits up to 6\", Commercial, Rideshare, Hybrid, Maintenance Pkgs 1–3",
         claimsWorkflow: "Over 86,000 service centers nationwide • Posted labor rate • Prior auth at 1-800-871-0467",
         highlights: [
           "4 distinct coverage levels from Powertrain (Ignition) to Exclusionary (Redline)",
-          "No model year restriction with eligibility up to 175,000 odometer miles",
-          "Up to $100 deductible waived when customer returns to the selling dealership",
+          "Salvage title vehicles accepted with $0 surcharge; up to 175,000 odometer miles",
+          "Deductible options: $0, $100, $150, $250, $500 (up to $100 waived at selling dealer)",
           "Optional Maintenance Packages (brake pads, oil changes, wipers, battery, tech group)"
         ],
         exclusionsSummary: "Inadequate maintenance, corrosion, normal wear items (bulbs, filters, brake pads unless optioned), lift kits over 6 inches, and commercial use on diesel/turbo vehicles."
@@ -375,17 +375,18 @@
         liftCommercialEligible: true,
         bestFor: "Late-Model & Certified Vehicles Under Factory Powertrain",
         coverageTiers: "Redline Exclusionary WRAP (Supplements OEM Powertrain)",
-        maxEligibility: "Requires 30 Days & 1,000 Miles Remaining on Full OEM Bumper-to-Bumper Warranty",
+        maxEligibility: "30 Days & 1,000 Mi Remaining on OEM Warranty • Salvage Eligible ($0 Surcharge)",
         maxTerms: "60/60k • 60/100k • 72/70k • 120 Mos / 100k Mi",
-        deductibles: ["$0", "$50", "$100", "$150", "$250", "$500", "Up to $100 Waived at Selling Dealer"],
+        deductibles: ["$0", "$100", "$150", "$250", "$500", "Up to $100 Waived at Selling Dealer"],
+        salvageGapRules: "Salvage Title Vehicles Eligible with $0 Surcharge",
         limitOfLiability: "Actual Cash Value (ACV) per NADA Guide",
         rentalTowing: "Rental $40/day (5 days max, immediate if left at shop) • Towing $100/occurrence • 24/7 Roadside",
-        surchargesOptions: "4WD/AWD, Diesel, 1-Ton, Factory Turbo/Supercharger, Hybrid/EV, Lift Kit (up to 6\"), Commercial, Rideshare",
+        surchargesOptions: "Salvage Cars ($0 Surcharge), 4WD/AWD, Diesel, 1-Ton, Factory Turbo/Supercharger, Hybrid/EV, Lift Kit (up to 6\"), Commercial, Rideshare",
         claimsWorkflow: "24/7 Roadside Assistance • Posted labor rate • Direct service drive authorization",
         highlights: [
           "Wraps exclusionary bumper-to-bumper protection around active factory powertrain warranties",
-          "Covers steering, brakes, suspension, fuel delivery, cooling, electrical, A/C, and seals/gaskets",
-          "Up to $100 deductible waived if repairs are performed at the selling dealer",
+          "Salvage title vehicles eligible with $0 surcharge",
+          "Deductible options: $0, $100, $150, $250, $500 (up to $100 waived at selling dealer)",
           "Optional add-ons for Technology Group and routine maintenance items"
         ],
         exclusionsSummary: "Original manufacturer powertrain warranty must be active at time of contract issuance. Excludes glass, paint, tires/wheels, catalytic converter, shocks/struts, and non-OEM accessories."
@@ -400,18 +401,19 @@
         liftCommercialEligible: true,
         bestFor: "Battery Electric Vehicles (BEVs) & Plug-In Hybrids",
         coverageTiers: "Purpose-Built Exclusionary EV & Hybrid VSC (40+ EV-Specific Systems)",
-        maxEligibility: "All Qualifying Electric & Hybrid Vehicles",
+        maxEligibility: "Qualifying Electric & Hybrid Vehicles • Salvage Eligible ($0 Surcharge)",
         maxTerms: "Flexible Multi-Year EV Terms (Rate Sheet Dependent)",
-        deductibles: ["$0", "$50", "$100", "$150", "$250", "$500", "Selling Dealer Waiver Available"],
-        limitOfLiability: "High-Value EV Component Protection (Battery up to $42k / Motor up to $33k)",
+        deductibles: ["$0", "$100", "$150", "$250", "$500", "Selling Dealer Waiver Available"],
+        salvageGapRules: "Salvage Title EVs/Hybrids Eligible with $0 Surcharge",
+        limitOfLiability: "EV Battery Replacement up to $40,000 • Electric Motor up to $33,000",
         rentalTowing: "Mobile Roadside Charging via NSD • Specialized EV Flatbed Towing • Rental Benefits",
-        surchargesOptions: "4WD/AWD, 1-Ton Vehicle, Manufacturer Tow Package, Rideshare, Commercial Use, Optional Tech & Seals/Gaskets",
+        surchargesOptions: "Salvage Cars ($0 Surcharge), 4WD/AWD, 1-Ton Vehicle, Manufacturer Tow Package, Rideshare, Commercial Use, Optional Tech & Seals/Gaskets",
         claimsWorkflow: "Specialized EV technician & service network • Cirba Solutions EPA-compliant battery recycling",
         highlights: [
-          "Eliminates 100+ ICE gas components and adds 40+ systems exclusive to EVs & Hybrids",
-          "Covers EV Battery (up to $42k repair cost), Electric Motor (up to $33k), Battery Control Module ($21k), Charger ($2.8k)",
-          "Includes NSD mobile roadside charging if stranded with a depleted battery",
-          "Nationwide EV battery recycling partnership with Cirba Solutions"
+          "EV Battery replacement coverage up to $40,000 and Electric Motor coverage up to $33,000",
+          "Salvage title EVs and Hybrids accepted with $0 surcharge",
+          "Deductible options: $0, $100, $150, $250, $500",
+          "Includes NSD mobile roadside charging if stranded with a depleted battery"
         ],
         exclusionsSummary: "Inadequate maintenance, corrosion, wear items (brake pads, wiper blades, bulbs unless optional coverage selected), and non-manufacturer hitch modifications."
       },
@@ -425,18 +427,19 @@
         liftCommercialEligible: false,
         bestFor: "Dealer Certified Pre-Owned (CPO) Inventory Programs",
         coverageTiers: "Certified Vehicle Stated & Comprehensive Protection (125-Point Inspection)",
-        maxEligibility: "Vehicles Passing 125-Point Safety & Performance Inspection",
+        maxEligibility: "Vehicles Passing 125-Point Inspection • Salvage Eligible ($0 Surcharge)",
         maxTerms: "Certified Wrap & Limited Warranty Terms",
-        deductibles: ["$0", "$50", "$100", "Deductible Discounts at Selling Dealer"],
+        deductibles: ["$0", "$100", "$150", "$250", "$500", "Deductible Discounts at Selling Dealer"],
+        salvageGapRules: "Salvage Title Vehicles Eligible with $0 Surcharge",
         limitOfLiability: "Actual Cash Value (ACV)",
         rentalTowing: "24-Hr Roadside • Substitute Transportation/Rental • Trip Interruption • Lockout, Fuel & Battery Boost",
-        surchargesOptions: "1-Ton Vehicle Surcharge • Hybrid/Electric Vehicle Component Surcharge",
+        surchargesOptions: "Salvage Cars ($0 Surcharge), 1-Ton Vehicle Surcharge, Hybrid/Electric Vehicle Component Surcharge",
         claimsWorkflow: "Mobile app step-by-step claims tracking • 80,000+ service centers nationwide • Posted labor rate",
         highlights: [
           "Turnkey dealer Certified Pre-Owned (CPO) branding with 125-point inspection checklist",
-          "Covers Engine, Transmission, A/C, Transfer Case, Drive Axle, Steering, Electrical & Fuel System",
-          "Customers can track every step of their claim via mobile app",
-          "Backed by 30+ years of administration and over $1.4B in paid claims"
+          "Salvage title vehicles eligible with $0 surcharge",
+          "Deductible options: $0, $100, $150, $250, $500 with selling dealer deductible discounts",
+          "Customers can track every step of their claim via mobile app"
         ],
         exclusionsSummary: "Requires documented 125-point safety and performance inspection prior to delivery. Excludes normal wear items, corrosion, and lack of scheduled maintenance."
       },
@@ -445,25 +448,26 @@
         name: "Dealer Loyalty Protection",
         administrator: "LotSolutions, Inc. / Auto Knight Motor Club",
         underwriter: "Lyndon Southern Insurance Co. (Fortegra)",
-        badge: "Retention & Loyalty VSC",
+        badge: "Retention, Salvage & GAP",
         segment: "loyalty",
         liftCommercialEligible: true,
-        bestFor: "Customer Retention, Service Drive Loyalty & Used Inventory",
-        coverageTiers: "Powertrain Plus, Stated Component & Exclusionary (IntelliDrive VSC)",
-        maxEligibility: "Standard & High-Mileage Used Inventory (Seals & Gaskets up to 150k Mi)",
+        bestFor: "Customer Retention, Salvage Inventory & Clean/Salvage GAP",
+        coverageTiers: "Powertrain Plus, Stated Component & Exclusionary (IntelliDrive VSC) + GAP",
+        maxEligibility: "Clean & Salvage Title Inventory (Seals & Gaskets up to 150k Mi)",
         maxTerms: "12-Month Default up to Multi-Year Retail Terms (Transferable for $50)",
-        deductibles: ["$0", "$50", "$100", "$200", "$1,000 Hybrid/EV Battery Deductible"],
+        deductibles: ["$100 Deductible Only"],
+        salvageGapRules: "Salvage Cars: +$200 Surcharge • GAP: Clean Title Eligible (+$100 Surcharge for Salvage)",
         limitOfLiability: "Vehicle ACV or National Labor & Parts Manual Cost",
         rentalTowing: "Rental $30/day up to 6 days ($180 max, $0 deductible) • Towing $50/occurrence • 24/7 Auto Knight Roadside ($100 max)",
-        surchargesOptions: "4WD/AWD, Turbo/Supercharger, Diesel, 2\"–6\" Lift / up to 4\" Drop, Commercial Use, Rideshare (Uber/Lyft), Hybrid Battery (<70% capacity)",
+        surchargesOptions: "Salvage Vehicle (+$200 Surcharge), GAP Clean Title & Salvage (+$100 Surcharge), 4WD/AWD, Turbo, Diesel, 2\"–6\" Lift / 4\" Drop, Commercial, Rideshare",
         claimsWorkflow: "24/7 online claims portal at dealerloyaltyprotection.com • Phone auth at (844) 241-5518",
         highlights: [
-          "Covers Wear & Tear breakdowns across Powertrain Plus, Stated, and Exclusionary tiers",
-          "Includes Seals & Gaskets coverage up to 150,000 miles (cylinder head & intake gaskets up to 100k mi)",
-          "Supports 2\" to 6\" lifted trucks and up to 4\" lowered vehicles, plus Uber/Lyft rideshare",
-          "24/7 online claims filing via dealerloyaltyprotection.com with direct repair facility payment"
+          "Simple flat $100 deductible across all coverage tiers",
+          "Accepts Salvage title vehicles (+$200 surcharge) and offers GAP for both Clean and Salvage (+$100 surcharge)",
+          "Covers Wear & Tear breakdowns plus Seals & Gaskets up to 150,000 miles",
+          "Supports 2\" to 6\" lifted trucks, up to 4\" lowered vehicles, and Uber/Lyft rideshare"
         ],
-        exclusionsSummary: "Branded/salvage/flood titles, pre-existing conditions, vehicles over 20 years old for roadside assistance, and commercial towing/snowplow/emergency use."
+        exclusionsSummary: "Pre-existing conditions, vehicles over 20 years old for roadside assistance, and commercial towing/snowplow/emergency use."
       }
     ];
 
@@ -508,7 +512,6 @@
       const thead = document.getElementById('tableHead');
       const tbody = document.getElementById('tableBody');
 
-      // Header Row
       let headHTML = `<tr class="bg-slate-50 border-b border-slate-200">
         <th class="sticky left-0 z-20 bg-slate-50 p-4 w-52 text-xs font-extrabold uppercase tracking-wider text-slate-500 border-r border-slate-200 align-bottom">
           Program Spec
@@ -535,7 +538,6 @@
       headHTML += `</tr>`;
       thead.innerHTML = headHTML;
 
-      // Comparison Rows
       const rows = [
         {
           label: "Deductible Options",
@@ -544,8 +546,12 @@
           ).join('')}</div>`
         },
         {
+          label: "Salvage & GAP Rules",
+          render: p => `<span class="font-semibold text-slate-800">${p.salvageGapRules}</span>`
+        },
+        {
           label: "Best For",
-          render: p => `<span class="font-semibold text-slate-800">${p.bestFor}</span>`
+          render: p => `<span class="text-slate-700">${p.bestFor}</span>`
         },
         {
           label: "Coverage Levels",
@@ -558,6 +564,10 @@
         {
           label: "Available Terms",
           render: p => `<span class="text-slate-700">${p.maxTerms}</span>`
+        },
+        {
+          label: "Limit of Liability",
+          render: p => `<span class="text-xs font-medium text-slate-700">${p.limitOfLiability}</span>`
         },
         {
           label: "Underwriter / Backing",
@@ -617,16 +627,16 @@
                 </div>
               </div>
               <div>
+                <span class="font-bold text-slate-700">Salvage &amp; GAP:</span>
+                <span class="text-slate-600"> ${p.salvageGapRules}</span>
+              </div>
+              <div>
                 <span class="font-bold text-slate-700">Coverage Tiers:</span>
                 <span class="text-slate-600"> ${p.coverageTiers}</span>
               </div>
               <div>
                 <span class="font-bold text-slate-700">Eligibility:</span>
                 <span class="text-slate-600"> ${p.maxEligibility}</span>
-              </div>
-              <div>
-                <span class="font-bold text-slate-700">Terms:</span>
-                <span class="text-slate-600"> ${p.maxTerms}</span>
               </div>
             </div>
           </div>
@@ -695,10 +705,13 @@
       document.getElementById('drawerSub').textContent = `${p.administrator} • ${p.underwriter}`;
 
       document.getElementById('drawerBody').innerHTML = `
-        <div class="bg-brand-50/70 border border-brand-200 rounded-xl p-4">
-          <div class="text-xs font-bold uppercase tracking-wider text-brand-800 mb-2">Available Deductible Tiers</div>
+        <div class="bg-brand-50/70 border border-brand-200 rounded-xl p-4 space-y-2">
+          <div class="text-xs font-bold uppercase tracking-wider text-brand-800">Available Deductible Tiers</div>
           <div class="flex flex-wrap gap-1.5">
             ${p.deductibles.map(d => `<span class="text-xs font-bold px-2.5 py-1 rounded-md bg-white text-brand-800 border border-brand-200 shadow-2xs">${d}</span>`).join('')}
+          </div>
+          <div class="pt-1 text-xs font-semibold text-brand-900">
+            ${p.salvageGapRules}
           </div>
         </div>
 
