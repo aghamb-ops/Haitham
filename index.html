@@ -86,4 +86,641 @@
           Compare Warranty Administrators &amp; Stacked Dealer Programs
         </h1>
         <p class="mt-4 text-base sm:text-lg text-brand-100/90 leading-relaxed">
-          Each column below represents a primary warranty administrator offered by <strong class="text-white">H&amp;M FLEET</strong>, with all of their underlying VSC, EV, Wrap, CPO, and GAP programs stacked cleanly underneath
+          Each column below represents a primary warranty administrator offered by <strong class="text-white">H&amp;M FLEET</strong>, with all of their underlying VSC, EV, Wrap, CPO, and GAP programs stacked cleanly underneath. Wholesale dealer net rate cards are emailed directly upon verification.
+        </p>
+      </div>
+
+      <!-- Quick Value Strip -->
+      <div class="mt-8 grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 pt-6 border-t border-white/10 text-xs sm:text-sm">
+        <div class="flex items-center gap-2.5 text-brand-100">
+          <svg class="w-5 h-5 text-brand-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          <span>Up to ~280k Miles &amp; Salvage Eligible</span>
+        </div>
+        <div class="flex items-center gap-2.5 text-brand-100">
+          <svg class="w-5 h-5 text-brand-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          <span>$0 to $500 Deductible Options</span>
+        </div>
+        <div class="flex items-center gap-2.5 text-brand-100">
+          <svg class="w-5 h-5 text-brand-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          <span>EV ($40k Battery), CPO, Wrap &amp; GAP</span>
+        </div>
+        <div class="flex items-center gap-2.5 text-brand-100">
+          <svg class="w-5 h-5 text-brand-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+          <span>Gated Dealer Net Rate Sheets</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Workspace -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+
+    <!-- Filter Bar -->
+    <div class="bg-white rounded-xl border border-slate-200 p-4 mb-6 shadow-sm flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+      <div class="flex flex-wrap items-center gap-2" id="filterPills">
+        <button data-filter="all" class="filter-btn active px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-brand-700 text-white transition">
+          All Administrators (2)
+        </button>
+        <button data-filter="ev" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
+          EV &amp; Hybrid Coverage
+        </button>
+        <button data-filter="salvage" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
+          Salvage Title Programs
+        </button>
+        <button data-filter="high-mileage" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
+          High-Mileage (175k–280k Mi)
+        </button>
+        <button data-filter="gap" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
+          GAP &amp; Retention
+        </button>
+      </div>
+
+      <div class="flex items-center gap-3 text-xs text-slate-500">
+        <span class="inline-flex items-center gap-1.5">
+          <span class="w-2 h-2 rounded-full bg-brand-600"></span>
+          Click any stacked product for full specs
+        </span>
+      </div>
+    </div>
+
+    <!-- STACKED ADMINISTRATOR COLUMNS GRID -->
+    <div id="adminGrid" class="grid grid-cols-1 lg:grid-cols-2 gap-6 items-start"></div>
+
+    <!-- Dealer Disclosure Banner -->
+    <div class="mt-8 bg-brand-50/70 border border-brand-200 rounded-xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+      <div class="flex items-start gap-3">
+        <div class="w-9 h-9 rounded-lg bg-brand-100 text-brand-700 flex items-center justify-center shrink-0 mt-0.5">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+          </svg>
+        </div>
+        <div>
+          <h3 class="text-sm font-bold text-slate-900">Why Dealer Net Pricing Is Not Listed Publicly</h3>
+          <p class="text-xs text-slate-600 mt-1 leading-relaxed">
+            To protect dealership retail F&amp;I margins and comply with administrator dealer agreements, wholesale rate cards, surcharge schedules, and dealer onboarding packets are distributed exclusively via verified dealership email.
+          </p>
+        </div>
+      </div>
+      <button onclick="openRateModal()" class="shrink-0 bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold px-4 py-2.5 rounded-lg transition">
+        Request Rate Sheets via Email
+      </button>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t border-slate-200 mt-16 py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+      <div class="flex items-center gap-2.5">
+        <span class="font-extrabold text-brand-700">H&amp;M FLEET</span>
+        <span>•</span>
+        <span>Dealership F&amp;I Warranty Solutions</span>
+      </div>
+      <div>
+        Informational B2B comparison portal only. No consumer purchases processed online. Coverage subject to official contract terms.
+      </div>
+    </div>
+  </footer>
+
+  <!-- SLIDE-OVER SPEC DRAWER -->
+  <div id="specDrawerOverlay" class="fixed inset-0 z-40 bg-slate-900/50 backdrop-blur-xs hidden transition-opacity" onclick="closeDrawer()"></div>
+  <aside id="specDrawer" class="fixed top-0 right-0 z-50 h-full w-full max-w-xl bg-white shadow-2xl border-l border-slate-200 transform translate-x-full transition-transform duration-300 flex flex-col">
+    <div class="px-6 py-5 border-b border-slate-200 flex items-center justify-between bg-slate-50">
+      <div>
+        <span id="drawerBadge" class="inline-block text-[11px] font-bold uppercase tracking-wider text-brand-700 bg-brand-50 border border-brand-200 px-2.5 py-0.5 rounded-full mb-1"></span>
+        <h2 id="drawerTitle" class="text-xl font-extrabold text-slate-900"></h2>
+        <p id="drawerSub" class="text-xs text-slate-500 mt-0.5"></p>
+      </div>
+      <button onclick="closeDrawer()" class="p-2 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-200/60 transition">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+
+    <div id="drawerBody" class="p-6 overflow-y-auto space-y-6 flex-1 text-sm"></div>
+
+    <div class="p-5 border-t border-slate-200 bg-slate-50 flex items-center justify-between gap-3">
+      <div class="text-xs text-slate-500">
+        Wholesale dealer cost sent via email
+      </div>
+      <button id="drawerQuoteBtn" class="bg-brand-700 hover:bg-brand-800 text-white text-xs font-semibold px-5 py-2.5 rounded-lg shadow-sm transition">
+        Email Rate Sheet for This Program
+      </button>
+    </div>
+  </aside>
+
+  <!-- RATE SHEET REQUEST MODAL (Netlify Forms Ready) -->
+  <div id="rateModalOverlay" class="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs hidden items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-lg w-full shadow-2xl border border-slate-200 overflow-hidden max-h-[90vh] flex flex-col">
+      <div class="px-6 py-4 bg-brand-900 text-white flex items-center justify-between shrink-0">
+        <div>
+          <h3 class="text-base font-bold">Request Dealer Net Rate Sheets</h3>
+          <p class="text-xs text-brand-200 mt-0.5">Select the administrators &amp; programs you want emailed</p>
+        </div>
+        <button onclick="closeRateModal()" class="text-brand-200 hover:text-white p-1">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <form name="dealer-rate-sheet" method="POST" data-netlify="true" onsubmit="handleFormSubmit(event)" class="p-6 space-y-4 text-sm overflow-y-auto">
+        <input type="hidden" name="form-name" value="dealer-rate-sheet" />
+
+        <div>
+          <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">Programs Requested</label>
+          <div id="modalProgramCheckboxes" class="space-y-3"></div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Dealership Name *</label>
+            <input type="text" name="dealership_name" required placeholder="e.g., Apex Auto Group" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-brand-600 focus:outline-none">
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">City &amp; State *</label>
+            <input type="text" name="city_state" required placeholder="e.g., Dallas, TX" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-brand-600 focus:outline-none">
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Contact Name &amp; Title *</label>
+            <input type="text" name="contact_name" required placeholder="e.g., Jordan Lee, F&I Director" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-brand-600 focus:outline-none">
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Dealership Type</label>
+            <select name="lot_type" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-brand-600 focus:outline-none bg-white">
+              <option value="Franchise Dealer">Franchise Dealership</option>
+              <option value="Independent Used Lot">Independent Used Lot</option>
+              <option value="Buy Here Pay Here (BHPH)">Buy Here Pay Here (BHPH)</option>
+              <option value="Commercial / Fleet Dealer">Commercial / Fleet Dealer</option>
+              <option value="Luxury / Exotic Dealer">Luxury / Exotic Dealer</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Work Email *</label>
+            <input type="email" name="email" required placeholder="fi-director@dealership.com" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-brand-600 focus:outline-none">
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Direct Phone *</label>
+            <input type="tel" name="phone" required placeholder="(555) 234-5678" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-brand-600 focus:outline-none">
+          </div>
+        </div>
+
+        <div class="pt-2 flex items-center justify-end gap-3 border-t border-slate-100">
+          <button type="button" onclick="closeRateModal()" class="px-4 py-2 text-xs font-semibold text-slate-600 hover:text-slate-900">Cancel</button>
+          <button type="submit" class="bg-brand-700 hover:bg-brand-800 text-white text-xs font-semibold px-5 py-2.5 rounded-lg shadow-sm transition">
+            Send Rate Sheet Request
+          </button>
+        </div>
+      </form>
+
+      <div id="formSuccessBanner" class="hidden p-8 text-center space-y-3">
+        <div class="w-12 h-12 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center mx-auto">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+        </div>
+        <h4 class="text-lg font-bold text-slate-900">Rate Sheet Request Received</h4>
+        <p class="text-xs text-slate-600 max-w-sm mx-auto leading-relaxed">
+          Thank you. Your H&amp;M FLEET representative will email the requested wholesale rate sheets and dealer onboarding packet shortly.
+        </p>
+        <button onclick="closeRateModal()" class="mt-2 bg-slate-900 text-white text-xs font-semibold px-5 py-2 rounded-lg">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // H&M FLEET — ADMINISTRATORS WITH STACKED SUB-PRODUCTS
+    // To add a new Warranty Company later, add a new administrator object below.
+    // =========================================================================
+    const ADMINISTRATORS = [
+      {
+        id: "royal-admin",
+        name: "Royal Administration Services",
+        tagline: "5 Stacked Dealer Programs • A.M. Best 'A' Rated Backing",
+        underwriter: "A.M. Best 'A' Rated Carrier (Assurant / United Service Protection)",
+        deductibles: ["$0", "$100", "$150", "$250", "$500", "Up to $100 Waived at Selling Dealer"],
+        salvageRule: "Salvage Title Vehicles Eligible with $0 Surcharge",
+        evHighlight: "EV Battery Replacement up to $40,000 (Fully Charged EV)",
+        networkStats: "86,000+ Service Centers Nationwide • Posted Labor Rate • 24/7 Roadside",
+        tags: ["ev", "salvage", "high-mileage"],
+        products: [
+          {
+            id: "royal-drive",
+            name: "Royal Drive VSC",
+            badge: "Flagship 4-Tier VSC",
+            summary: "No model year restriction • Up to 175,000 miles at sale • Terms up to 120 mos / 125k mi.",
+            tiers: "Ignition (Powertrain), Accelerate (Mid), Overdrive (High), Redline (Exclusionary)",
+            eligibility: "No Model Year Limit • Up to 175,000 Miles • Salvage Eligible ($0 Surcharge)",
+            terms: "Up to 120 Mos / 125k Mi (Add-On up to 84 Mos / 125k Mi)",
+            limitOfLiability: "Actual Cash Value (ACV) per NADA Guide",
+            rentalTowing: "Rental $40/day (5 days max, immediate if left at shop) • Towing $100/occurrence • 24/7 Roadside",
+            surcharges: "Salvage Cars ($0 Surcharge), 4WD/AWD, Diesel, 1-Ton, Turbo/Supercharger, Lift Kits up to 6\", Commercial, Rideshare, Hybrid, Maintenance Pkgs 1–3",
+            claims: "86,000+ service centers nationwide • Posted labor rate • Prior auth at 1-800-871-0467",
+            highlights: [
+              "4 distinct coverage levels from Powertrain (Ignition) to Exclusionary (Redline)",
+              "No model year restriction with eligibility up to 175,000 odometer miles",
+              "Salvage title vehicles accepted with $0 surcharge",
+              "Deductibles: $0, $100, $150, $250, $500 (up to $100 waived at selling dealer)"
+            ],
+            exclusions: "Inadequate maintenance, corrosion, normal wear items (bulbs, filters, brake pads unless optioned), lift kits over 6 inches, and commercial use on diesel/turbo vehicles."
+          },
+          {
+            id: "buyers-choice",
+            name: "Buyer's Choice",
+            badge: "Value Powertrain VSC",
+            summary: "Streamlined Powertrain & Powertrain Plus coverage built for budget-conscious used inventory.",
+            tiers: "Powertrain • Powertrain Plus (Adds Differential/Transfer Case, Drive Axle, Turbo, A/C, Electrical & Cooling)",
+            eligibility: "Used Retail Inventory • Salvage Eligible ($0 Surcharge)",
+            terms: "Flexible Short-to-Mid Term Retail Options",
+            limitOfLiability: "Actual Cash Value (ACV) per NADA Guide",
+            rentalTowing: "24/7 Roadside Assistance • Rental Vehicle Coverage",
+            surcharges: "Salvage Cars ($0 Surcharge), Optional Seals & Gaskets, Technology Group, Maintenance (Brake Pads, Oil Changes, Wipers, Battery/Bulbs)",
+            claims: "86,000+ service centers nationwide • Flexible monthly payment options",
+            highlights: [
+              "Two straightforward tiers: Powertrain (Engine/Transmission) and Powertrain Plus",
+              "Powertrain Plus adds Differential, Transfer Case, Drive Axle, Turbo, A/C, Electrical & Cooling",
+              "Salvage title vehicles eligible with $0 surcharge",
+              "Optional add-ons for Seals & Gaskets, Technology Group, and routine maintenance"
+            ],
+            exclusions: "Fuel system and non-optioned seals/gaskets on base tiers, normal wear items, corrosion, and lack of scheduled maintenance."
+          },
+          {
+            id: "redline-wrap",
+            name: "RedLine WRAP",
+            badge: "Factory Powertrain Wrap",
+            summary: "Exclusionary bumper-to-bumper wrap around active OEM factory powertrain warranties (up to 120 mos / 100k mi).",
+            tiers: "Redline Exclusionary WRAP (Supplements OEM Powertrain)",
+            eligibility: "Requires 30 Days & 1,000 Miles Remaining on Full OEM Warranty • Salvage Eligible ($0 Surcharge)",
+            terms: "60/60k • 60/100k • 72/70k • 120 Mos / 100k Mi",
+            limitOfLiability: "Actual Cash Value (ACV) per NADA Guide",
+            rentalTowing: "Rental $40/day (5 days max, immediate if left at shop) • Towing $100/occurrence • 24/7 Roadside",
+            surcharges: "Salvage Cars ($0 Surcharge), 4WD/AWD, Diesel, 1-Ton, Factory Turbo/Supercharger, Hybrid/EV, Lift Kit (up to 6\"), Commercial, Rideshare",
+            claims: "24/7 Roadside Assistance • Posted labor rate • Direct service drive authorization",
+            highlights: [
+              "Wraps exclusionary protection around active factory powertrain warranties",
+              "Covers steering, brakes, suspension, fuel delivery, cooling, electrical, A/C, and seals/gaskets",
+              "Salvage title vehicles eligible with $0 surcharge",
+              "Deductibles: $0, $100, $150, $250, $500 (up to $100 waived at selling dealer)"
+            ],
+            exclusions: "Original manufacturer powertrain warranty must be active at time of contract issuance. Excludes glass, paint, tires/wheels, catalytic converter, shocks/struts, and non-OEM accessories."
+          },
+          {
+            id: "fully-charged-ev",
+            name: "Fully Charged EV",
+            badge: "Dedicated EV & Hybrid",
+            summary: "Purpose-built exclusionary EV & Hybrid VSC covering EV battery replacement up to $40,000.",
+            tiers: "Fully Charged Exclusionary EV & Hybrid Plan (40+ EV-Specific Systems)",
+            eligibility: "EVs & Hybrids with >=80% Battery Capacity • Salvage Eligible ($0 Surcharge)",
+            terms: "Used: 3m/3k to 60m/100k • New: 36m/75k to 120m/150k",
+            limitOfLiability: "EV Battery Replacement up to $40,000 • Vehicle Repairs up to NADA Trade-In Value",
+            rentalTowing: "Mobile Roadside Charging • Rental $50/day (5 days max, immediate if left at shop) • Towing $100/occurrence",
+            surcharges: "Salvage Cars ($0 Surcharge), 4WD/AWD, 1-Ton Vehicle, Towing Package, Rideshare, Commercial Use, Optional Maintenance/Tech",
+            claims: "Degradation coverage begins at 70% • EPA-compliant battery removal • Pothole/road hazard battery damage covered",
+            highlights: [
+              "EV Battery replacement coverage up to $40,000 (triggers when battery degrades below 70%)",
+              "Covers potholes/road hazard damage to EV battery and includes mobile roadside charging",
+              "Salvage title EVs and Hybrids eligible with $0 surcharge",
+              "Deductibles: $0, $100, $150, $250, $500 (up to $100 waived at selling dealer)"
+            ],
+            exclusions: "Vehicles whose battery cannot hold at least 80% original capacity at time of sale, inadequate maintenance, corrosion, and non-optioned wear items."
+          },
+          {
+            id: "royal-treatment-cpo",
+            name: "The Royal Treatment",
+            badge: "Certified Pre-Owned (CPO)",
+            summary: "Turnkey dealer CPO program paired with a 125-point inspection and mobile app claims tracking.",
+            tiers: "Certified Vehicle Stated & Comprehensive Protection (125-Point Inspection)",
+            eligibility: "Vehicles Passing 125-Point Safety & Performance Inspection • Salvage Eligible ($0 Surcharge)",
+            terms: "Certified Wrap & Limited Warranty Terms",
+            limitOfLiability: "Actual Cash Value (ACV)",
+            rentalTowing: "24-Hr Roadside • Substitute Transportation/Rental • Trip Interruption • Lockout, Fuel & Battery Boost",
+            surcharges: "Salvage Cars ($0 Surcharge), 1-Ton Vehicle Surcharge, Hybrid/Electric Vehicle Component Surcharge",
+            claims: "Mobile app step-by-step claims tracking • 80,000+ service centers nationwide • Posted labor rate",
+            highlights: [
+              "Turnkey dealer Certified Pre-Owned (CPO) branding with 125-point inspection checklist",
+              "Salvage title vehicles eligible with $0 surcharge",
+              "Customers track every step of their claim via mobile app",
+              "Backed by 30+ years of administration and over $1.4B in paid claims"
+            ],
+            exclusions: "Requires documented 125-point safety and performance inspection prior to delivery. Excludes normal wear items, corrosion, and lack of scheduled maintenance."
+          }
+        ]
+      },
+      {
+        id: "dealer-loyalty",
+        name: "Dealer Loyalty Protection (DLP)",
+        tagline: "2 Stacked Dealer Programs • Fortegra / Lyndon Southern Backing",
+        underwriter: "Lyndon Southern Insurance Co. (Fortegra Group — A Rated)",
+        deductibles: ["$100 Deductible Only"],
+        salvageRule: "Salvage Cars: +$200 Surcharge • GAP: Clean Title & Salvage (+$100 Surcharge)",
+        evHighlight: "Hybrid & EV Battery Add-On Available (<70% Capacity)",
+        networkStats: "Direct-Pay to Repair Shop • 24/7 Portal at dealerloyaltyprotection.com • 24/7 Roadside",
+        tags: ["salvage", "high-mileage", "gap", "ev"],
+        products: [
+          {
+            id: "dlp-intellidrive-vsc",
+            name: "IntelliDrive VSC + GAP",
+            badge: "Core Loyalty VSC & GAP",
+            summary: "Flat $100 deductible • Powertrain Plus, Stated & Exclusionary • Salvage (+$200) & Clean/Salvage GAP (+$100).",
+            tiers: "Powertrain Plus, Stated Component & Exclusionary (IntelliDrive VSC) + GAP",
+            eligibility: "Clean & Salvage Title Inventory (+$200 Salvage Surcharge) • Seals & Gaskets up to 150k Mi",
+            terms: "12-Month Default up to Multi-Year Retail Terms (Transferable for $50)",
+            limitOfLiability: "Vehicle ACV or National Labor & Parts Manual Cost",
+            rentalTowing: "Rental $30/day up to 6 days ($180 max, $0 deductible) • Towing $50/occurrence • 24/7 Auto Knight Roadside ($100 max)",
+            surcharges: "Salvage Vehicle (+$200 Surcharge), GAP Clean Title & Salvage (+$100 Surcharge), 4WD/AWD, Turbo, Diesel, 2\"–6\" Lift / 4\" Drop, Commercial, Rideshare",
+            claims: "24/7 online claims portal at dealerloyaltyprotection.com • Phone auth at (844) 241-5518",
+            highlights: [
+              "Simple flat $100 deductible across all coverage levels",
+              "Accepts Salvage title vehicles (+$200 surcharge) and offers GAP for both Clean and Salvage (+$100 surcharge)",
+              "Covers Wear & Tear breakdowns plus Seals & Gaskets up to 150,000 miles",
+              "Supports 2\" to 6\" lifted trucks, up to 4\" lowered vehicles, and Uber/Lyft rideshare"
+            ],
+            exclusions: "Pre-existing conditions, vehicles over 20 years old for roadside assistance, and commercial towing/snowplow/emergency use."
+          },
+          {
+            id: "dlp-intellidrive-max",
+            name: "IntelliDrive MAX (High-Mileage)",
+            badge: "Day-1 Exclusionary up to ~280k Mi",
+            summary: "Day-1 exclusionary coverage for any model year up to ~280,000 miles at sale with direct shop payment.",
+            tiers: "Day-1 Exclusionary Coverage (Mechanical, Electrical, ADAS, Infotainment & High-Voltage Hybrid/EV)",
+            eligibility: "Any Model Year with Valid 17-Digit VIN • Up to ~280,000 Miles at Time of Sale (Up to 1-Ton GVWR)",
+            terms: "Flexible Multi-Year Terms • Day-1 Coverage (No Waiting Period)",
+            limitOfLiability: "Vehicle Actual Cash Value (ACV)",
+            rentalTowing: "Rental $30/day × 6 days ($180 max) • 24/7 Roadside Assistance (888-246-2014)",
+            surcharges: "4X4/AWD ($150), Turbo/Supercharger ($150), Diesel ($150), Rideshare ($250), Commercial ($400), Hybrid Battery ($600), EV Battery ($800), Lift up to 6\"/Drop 4\" ($1,000)",
+            claims: "Direct-Pay to repair facility after authorization • Selling dealer preferred or any licensed shop",
+            highlights: [
+              "Accepts high-mileage vehicles up to ~280,000 miles with any model year",
+              "Day-1 coverage effective immediately at time of sale with no waiting period",
+              "Covers ADAS cameras/sensors, infotainment, instrument cluster, and EV/Hybrid drive components",
+              "Vehicle Class Guide (Classes A, B, C) covering domestic, import, luxury, Tesla, Rivian & 1-ton pickups"
+            ],
+            exclusions: "Exotic performance models (AMG, BMW M-Series, Alpina, Ferrari, Lamborghini, Porsche 918/911, Audi R8, McLaren, Rolls-Royce, Bentley), motorhomes, and wear/maintenance items."
+          }
+        ]
+      }
+    ];
+
+    let currentFilter = 'all';
+
+    function renderAdmins() {
+      const grid = document.getElementById('adminGrid');
+      const filtered = ADMINISTRATORS.filter(admin => {
+        if (currentFilter === 'all') return true;
+        return admin.tags.includes(currentFilter);
+      });
+
+      grid.innerHTML = filtered.map(admin => `
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden flex flex-col">
+          <!-- Administrator Header -->
+          <div class="p-6 bg-gradient-to-r from-brand-900 to-brand-800 text-white">
+            <div class="flex items-start justify-between gap-3">
+              <div>
+                <span class="inline-block text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-white/15 text-brand-100 border border-white/20 mb-2">
+                  ${admin.tagline}
+                </span>
+                <h2 class="text-2xl font-extrabold tracking-tight text-white">${admin.name}</h2>
+                <p class="text-xs text-brand-100/90 mt-1">${admin.underwriter}</p>
+              </div>
+              <button onclick="openRateModal('${admin.id}')" class="shrink-0 bg-white text-brand-800 hover:bg-brand-50 text-xs font-bold px-3.5 py-2 rounded-lg shadow-sm transition">
+                Get Rate Sheets
+              </button>
+            </div>
+          </div>
+
+          <!-- Shared Administrator Rules Strip -->
+          <div class="p-5 bg-brand-50/60 border-b border-brand-100 space-y-3 text-xs">
+            <div>
+              <span class="font-bold uppercase tracking-wider text-[10px] text-brand-800 block mb-1.5">Deductible Options</span>
+              <div class="flex flex-wrap gap-1.5">
+                ${admin.deductibles.map(d => `
+                  <span class="font-bold px-2.5 py-0.5 rounded bg-white text-brand-800 border border-brand-200 shadow-2xs">${d}</span>
+                `).join('')}
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1">
+              <div class="bg-white p-2.5 rounded-lg border border-brand-200/80">
+                <span class="font-bold text-slate-900 block text-[11px]">Salvage &amp; GAP Policy</span>
+                <span class="text-slate-700 font-medium">${admin.salvageRule}</span>
+              </div>
+              <div class="bg-white p-2.5 rounded-lg border border-brand-200/80">
+                <span class="font-bold text-slate-900 block text-[11px]">EV / Battery Highlight</span>
+                <span class="text-slate-700 font-medium">${admin.evHighlight}</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Stacked Sub-Products List -->
+          <div class="p-5 space-y-3 flex-1">
+            <div class="flex items-center justify-between">
+              <span class="text-[11px] font-extrabold uppercase tracking-wider text-slate-500">
+                Stacked Programs Under ${admin.name} (${admin.products.length})
+              </span>
+              <span class="text-[11px] font-semibold text-brand-700">Wholesale Cost: Email Only</span>
+            </div>
+
+            <div class="space-y-3">
+              ${admin.products.map((prod, idx) => `
+                <div class="rounded-xl border border-slate-200 hover:border-brand-300 bg-slate-50/60 p-4 transition">
+                  <div class="flex items-start justify-between gap-3">
+                    <div>
+                      <div class="flex flex-wrap items-center gap-2">
+                        <span class="inline-flex items-center justify-center w-5 h-5 rounded-full bg-brand-700 text-white text-[10px] font-bold">${idx + 1}</span>
+                        <h3 class="text-base font-extrabold text-slate-900">${prod.name}</h3>
+                        <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-brand-50 text-brand-700 border border-brand-200">
+                          ${prod.badge}
+                        </span>
+                      </div>
+                      <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">${prod.summary}</p>
+                    </div>
+                  </div>
+
+                  <div class="mt-3 pt-3 border-t border-slate-200/80 flex flex-wrap items-center justify-between gap-2">
+                    <span class="text-[11px] font-medium text-slate-500">${prod.eligibility}</span>
+                    <div class="flex items-center gap-2">
+                      <button onclick="openDrawer('${admin.id}', '${prod.id}')" class="text-xs font-semibold text-slate-700 hover:text-brand-700 bg-white border border-slate-300 hover:border-brand-300 px-3 py-1.5 rounded-lg transition">
+                        Full Specs
+                      </button>
+                      <button onclick="openRateModal('${prod.id}')" class="text-xs font-semibold text-white bg-brand-700 hover:bg-brand-800 px-3 py-1.5 rounded-lg transition">
+                        Request Cost
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+
+          <!-- Administrator Footer -->
+          <div class="px-5 py-3.5 bg-slate-50 border-t border-slate-200 flex items-center justify-between text-xs text-slate-600">
+            <span>${admin.networkStats}</span>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // Filter Pills
+    document.getElementById('filterPills').addEventListener('click', e => {
+      const btn = e.target.closest('.filter-btn');
+      if (!btn) return;
+      document.querySelectorAll('.filter-btn').forEach(b => {
+        b.classList.remove('bg-brand-700', 'text-white');
+        b.classList.add('bg-slate-100', 'text-slate-700');
+      });
+      btn.classList.remove('bg-slate-100', 'text-slate-700');
+      btn.classList.add('bg-brand-700', 'text-white');
+      currentFilter = btn.dataset.filter;
+      renderAdmins();
+    });
+
+    // Drawer Logic
+    function openDrawer(adminId, prodId) {
+      const admin = ADMINISTRATORS.find(a => a.id === adminId);
+      if (!admin) return;
+      const prod = admin.products.find(p => p.id === prodId);
+      if (!prod) return;
+
+      document.getElementById('drawerBadge').textContent = `${admin.name} • ${prod.badge}`;
+      document.getElementById('drawerTitle').textContent = prod.name;
+      document.getElementById('drawerSub').textContent = admin.underwriter;
+
+      document.getElementById('drawerBody').innerHTML = `
+        <div class="bg-brand-50/70 border border-brand-200 rounded-xl p-4 space-y-2">
+          <div class="text-xs font-bold uppercase tracking-wider text-brand-800">Deductible Tiers &amp; Salvage Rules</div>
+          <div class="flex flex-wrap gap-1.5">
+            ${admin.deductibles.map(d => `<span class="text-xs font-bold px-2.5 py-1 rounded-md bg-white text-brand-800 border border-brand-200 shadow-2xs">${d}</span>`).join('')}
+          </div>
+          <div class="pt-1 text-xs font-semibold text-brand-900">
+            ${admin.salvageRule}
+          </div>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Program Highlights</h4>
+          <ul class="space-y-2">
+            ${prod.highlights.map(h => `
+              <li class="flex items-start gap-2 text-slate-700 text-xs leading-relaxed">
+                <svg class="w-4 h-4 text-brand-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span>${h}</span>
+              </li>
+            `).join('')}
+          </ul>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+          <div class="p-3.5 rounded-lg bg-slate-50 border border-slate-200">
+            <span class="font-bold text-slate-900 block mb-1">Coverage Tiers</span>
+            <span class="text-slate-600">${prod.tiers}</span>
+          </div>
+          <div class="p-3.5 rounded-lg bg-slate-50 border border-slate-200">
+            <span class="font-bold text-slate-900 block mb-1">Eligibility &amp; Terms</span>
+            <span class="text-slate-600">${prod.eligibility} (${prod.terms})</span>
+          </div>
+          <div class="p-3.5 rounded-lg bg-slate-50 border border-slate-200">
+            <span class="font-bold text-slate-900 block mb-1">Limit of Liability</span>
+            <span class="text-slate-600">${prod.limitOfLiability}</span>
+          </div>
+          <div class="p-3.5 rounded-lg bg-slate-50 border border-slate-200">
+            <span class="font-bold text-slate-900 block mb-1">Claims &amp; Authorization</span>
+            <span class="text-slate-600">${prod.claims}</span>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-1.5">Rental &amp; Roadside Benefits</h4>
+          <p class="text-xs text-slate-700 leading-relaxed bg-slate-50 p-3.5 rounded-lg border border-slate-200">${prod.rentalTowing}</p>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-1.5">Surcharges &amp; Optional Add-Ons</h4>
+          <p class="text-xs text-slate-700 leading-relaxed bg-slate-50 p-3.5 rounded-lg border border-slate-200">${prod.surcharges}</p>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-1.5">Key Contract Exclusions Summary</h4>
+          <p class="text-xs text-slate-600 leading-relaxed bg-amber-50/60 p-3.5 rounded-lg border border-amber-200/80">${prod.exclusions}</p>
+        </div>
+      `;
+
+      document.getElementById('drawerQuoteBtn').onclick = () => {
+        closeDrawer();
+        openRateModal(prod.id);
+      };
+
+      document.getElementById('specDrawerOverlay').classList.remove('hidden');
+      requestAnimationFrame(() => {
+        document.getElementById('specDrawer').classList.remove('translate-x-full');
+      });
+    }
+
+    function closeDrawer() {
+      document.getElementById('specDrawer').classList.add('translate-x-full');
+      setTimeout(() => {
+        document.getElementById('specDrawerOverlay').classList.add('hidden');
+      }, 250);
+    }
+
+    // Modal Logic (Grouped by Administrator)
+    function openRateModal(preselectId = null) {
+      const boxContainer = document.getElementById('modalProgramCheckboxes');
+      boxContainer.innerHTML = ADMINISTRATORS.map(admin => {
+        const selectAllAdmin = !preselectId || preselectId === admin.id;
+        return `
+          <div class="p-3 rounded-xl border border-slate-200 bg-slate-50/70">
+            <div class="text-[11px] font-extrabold uppercase tracking-wider text-brand-800 mb-2">${admin.name}</div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
+              ${admin.products.map(p => {
+                const checked = selectAllAdmin || preselectId === p.id ? 'checked' : '';
+                return `
+                  <label class="flex items-center gap-2 p-1.5 rounded-lg bg-white border border-slate-200 hover:border-brand-300 cursor-pointer text-xs font-medium text-slate-800">
+                    <input type="checkbox" name="programs[]" value="${admin.name} - ${p.name}" ${checked} class="rounded border-slate-300 text-brand-700 focus:ring-brand-600">
+                    <span>${p.name}</span>
+                  </label>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      document.querySelector('form[name="dealer-rate-sheet"]').classList.remove('hidden');
+      document.getElementById('formSuccessBanner').classList.add('hidden');
+
+      const overlay = document.getElementById('rateModalOverlay');
+      overlay.classList.remove('hidden');
+      overlay.classList.add('flex');
+    }
+
+    function closeRateModal() {
+      const overlay = document.getElementById('rateModalOverlay');
+      overlay.classList.add('hidden');
+      overlay.classList.remove('flex');
+    }
+
+    function handleFormSubmit(e) {
+      e.preventDefault();
+      const form = e.target;
+      const formData = new FormData(form);
+
+      fetch("/", {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: new URLSearchParams(formData).toString()
+      })
+        .then(() => {
+          form.classList.add('hidden');
+          document.getElementById('formSuccessBanner').classList.remove('hidden');
+        })
+        .catch(() => {
+          form.classList.add('hidden');
+          document.getElementById('formSuccessBanner').classList.remove('hidden');
+        });
+    }
+
+    // Initial Render
+    renderAdmins();
+  </script>
+</body>
+</html>
